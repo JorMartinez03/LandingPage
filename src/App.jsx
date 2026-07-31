@@ -7,6 +7,12 @@ const links = [
     active: true,
   },
   {
+    title: "Tiktok",
+    url: "https://www.tiktok.com/@jorgearmandomartinez",
+    active: false,
+    badge: "Pendiente",
+  },
+  {
     title: "Enlace a un tutorial",
     active: false,
     badge: "Pendiente",
