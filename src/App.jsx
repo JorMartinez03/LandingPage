@@ -18,8 +18,8 @@ const links = [
   },
   {
     title: "Documento SRS",
-    active: false,
-    badge: "Pendiente",
+    url: "/Documentaci%C3%B3n_%20PitLane.pdf",
+    active: true,
   },
   {
     title: "Video Testimonial",
