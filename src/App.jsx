@@ -8,14 +8,13 @@ const links = [
   },
   {
     title: "Tiktok",
-    url: "https://www.tiktok.com/@jorgearmandomartinez",
-    active: false,
-    badge: "Pendiente",
+    url: "https://vt.tiktok.com/ZS4frXvrY/",
+    active: true,
   },
   {
     title: "Enlace a un tutorial",
-    active: false,
-    badge: "Pendiente",
+    url: "https://youtube.com/watch?v=frhLL37eZ78&si=ffkmzLiPuF7Issig",
+    active: true,
   },
   {
     title: "SPA PitLane",
@@ -28,9 +27,9 @@ const links = [
     active: true,
   },
   {
-    title: "Video Testimonial",
-    active: false,
-    badge: "Pendiente",
+    title: "Video Reflexión",
+    url: "https://youtube.com/watch?v=DJYNkM4aAb0&si=QYjwFCwIP093cJaP",
+    active: true,
   },
 ];
 
