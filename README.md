@@ -53,5 +53,3 @@ npm run preview
 ## 🌐 Enlaces
 
 - **Portafolio:** https://portafolio-jorge-martinez.vercel.app/
-- **SPA PitLane:** https://pit-lane-spa.vercel.app/
-- **Repositorio:** https://github.com/JorMartinez03/LandingPage-Jorge-Martinez
